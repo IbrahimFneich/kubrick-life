@@ -304,6 +304,13 @@ body::after {
 .fx-on .cover-line.l1 { top: 67svh; }
 .fx-on .cover-line.l2 { top: 44svh; }
 
+/* special openers: each film draws its own title on a canvas (scenes/titles.js). The heading itself stays in the
+   page for screen readers; with motion on it is only hidden from sight. */
+.fx-on .opener.special .op-title { left: 0; top: 0; translate: none; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); font-size: 1px; }
+.fx-on .opener.special .op-hz { display: none; }
+.fx-on .opener.special .op-meta, .fx-on .opener.special .op-tag { z-index: 2; color: #fff; mix-blend-mode: difference; }
+html:not(.fx-on) .tcv { display: none; }
+
 /* the twelve years between the last two films */
 .quiet-years { font-weight: 800; }
 

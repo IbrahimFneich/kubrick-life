@@ -30,6 +30,7 @@ Then open http://127.0.0.1:8114/.
 | `scenes/core.js` | The scene registry, the drawing kit (with one-point perspective), and the sound engine |
 | `scenes/cover.js` | The cover: a gallery with one vanishing point |
 | `scenes/<name>.js` | One file per film: its scroll scene and its sound |
+| `scenes/titles.js` | The thirteen film titles: each chapter opens on a title drawn for its own film |
 | `assets/` | Seven photographs from Wikimedia Commons, credited at the foot of the page |
 | `tools/` | Two checks that run the page in a hidden browser |
 
@@ -72,6 +73,10 @@ Most scenes are a strip of shots (`shots()`), cut with short dips to black. Kubr
 point in the middle, so the kit has two helpers for it: `persp(cx, cy, f)` puts a point given in metres on the
 screen, and `floor7()` lays a textured floor or ceiling running away to that point. The trench, the château, the
 hotel corridor and the squad bay are all built with them.
+
+The title that opens each chapter is a scene too (`t-raft`, `t-roof`, …, all in `scenes/titles.js`): neon for
+*Killer's Kiss*, soldiers standing in the shape of the name for *Spartacus*, a mirror for *The Shining*. The real
+heading stays in the page for screen readers and for visitors who asked for reduced motion.
 
 The top comment of `scenes/core.js` has the full contract. Every scene file starts with a note on what it shows,
 shot by shot.
