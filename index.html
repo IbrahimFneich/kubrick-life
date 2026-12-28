@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kubrick Life</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="An unofficial scrolling tribute to the work and life of Stanley Kubrick: thirteen films, each with a scroll scene drawn in code, built on the one point in the middle of the frame.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Jost:ital,wght@0,300..900;1,400&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('fx-on');</script>
+</head>
+<body>
+
+<button class="menu-btn" id="menu-btn" aria-controls="menu" aria-expanded="false" aria-label="Open the chapter index"><i></i><i></i><i></i></button>
+<p class="side-label mono" id="side" aria-hidden="true"></p>
+<div class="hud mono" id="hud" aria-hidden="true"><span id="hud-film">Cover</span><span id="hud-tc">00:00:00:00</span><span id="hud-note">24 fps</span></div>
+<button class="sound-btn mono" id="sound" aria-pressed="false">Sound off</button>
+<dialog class="menu" id="menu" aria-label="Chapters">
+  <form method="dialog"><button class="menu-x" aria-label="Close the chapter index">Close</button></form>
+  <p class="mono menu-k">Work and life of Stanley Kubrick</p>
+  <ol class="menu-list" id="menu-list"></ol>
+</dialog>
+<dialog class="notes" id="notes" aria-label="What is new"></dialog>
+
+<main>
+
+
+<!-- ============ COVER ============ -->
+<header class="scene cover" id="top" data-sound="hush" data-scene="axis">
+  <div class="stage">
+    <canvas class="cv" aria-hidden="true"></canvas>
+    <p class="cover-meta mono"><span>Work and life of Stanley Kubrick</span><span>An unofficial tribute</span></p>
+    <h1 class="cover-word" aria-label="Kubrick"><span class="cw" data-fx="ls .7em .04em 0 .26 out | bl 30px 0px 0 .2 | o 0 1 0 .14 | o 1 0 .48 .58">Kubrick</span></h1>
+    <p class="cover-line l1" data-fx="o 0 1 .2 .26 | o 1 0 .4 .46">Born in New York on 26 July 1928.</p>
+    <p class="cover-line l2" data-fx="o 0 1 .74 .8 | o 1 0 .89 .94">Thirteen feature films in forty-six years. Almost every one is built on a single point in the middle of the frame.</p>
+    <p class="cover-hint mono" data-fx="o 1 0 0 .05">Scroll down. The camera only moves forward.</p>
+  </div>
+</header>
+
+<!-- ============ PROLOGUE ============ -->
+<section class="band paper intro" id="intro" data-sound="hush" data-label="Prologue">
+  <div class="wrap">
+    <p class="kicker mono">Prologue</p>
+    <p class="statement" data-words>Stanley Kubrick made thirteen feature films between 1953 and 1999, and showed his cut of the last one to its studio days before he died. He put the camera on the centre line of a room, let everything run to one point, and moved it slowly: backwards down a trench, forwards down a corridor. So this page stays on the axis too. You scroll, and the camera moves.</p>
+    <ul class="facts">
+      <li><b data-total="films" data-roll>13</b><span>feature films, 1953 to 1999</span></li>
+      <li><b data-total="hours" data-roll>27</b><span>hours of running time, back to back</span></li>
+      <li><b data-total="wins" data-roll>9</b><span>Academy Awards won by his films</span></li>
+      <li><b data-total="noms" data-roll>27</b><span>Academy Award nominations for his films</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ LIFE ============ -->
+<section class="band paper life" id="life" data-sound="hush" data-label="Life">
+  <div class="scene tl" style="--len:1150vh">
+    <div class="stage tl-stage">
+      <p class="tl-head mono">Life</p>
+      <article class="ev"><p class="ev-y">1928</p><div class="ev-t"><p>Born on 26 July in New York City, and raised in the Bronx. His father, Jack, is a doctor; his mother is Gertrude. A sister, Barbara, follows in 1934.</p></div><figure class="ev-f frame" style="--gw:.42"><span>The<br>Bronx</span></figure></article>
+      <article class="ev"><p class="ev-y">1941</p><div class="ev-t"><p>His father has taught him chess. At thirteen he is given a Graflex camera. Later he plays chess for money in Washington Square, “at 25 cents a game”.</p></div><figure class="ev-f frame photo" style="--gw:.66"><img src="assets/kubrick-chess-set.jpg" alt="A wooden chess set, the pieces set up on their board, in a museum display case" width="1600" height="899" loading="lazy"><figcaption class="mono">His own chess set, shown in Los Angeles in 2013. Photo: Matthew J. Cotter, CC BY-SA 2.0</figcaption></figure></article>
+      <article class="ev"><p class="ev-y">1945</p><div class="ev-t"><p>In April he photographs a news vendor among the headlines of President Roosevelt's death. <em>Look</em> magazine pays 25 dollars for the picture and prints it in June. He is sixteen and still at school, with poor grades.</p></div><figure class="ev-f frame" style="--gw:.4"><span>Look<br>$25</span></figure></article>
+      <article class="ev"><p class="ev-y">1947</p><div class="ev-t"><p>On 7 January his name appears among the staff of <em>Look</em>. He stays until 1950 and does more than 300 assignments. This one already runs down the middle of a street to one point.</p></div><figure class="ev-f frame photo" style="--gw:.74"><img src="assets/look-1949-chicago-night.jpg" alt="A wet city street at night seen from above, cars and buses nose to tail, cinema signs lit on both sides, everything running to one point in the distance" width="1600" height="1041" loading="lazy"><figcaption class="mono">State Street, Chicago, 1949. Photograph by Stanley Kubrick for Look</figcaption></figure></article>
+      <article class="ev"><p class="ev-y">1949</p><div class="ev-t"><p>On 18 January <em>Look</em> runs “Prizefighter”, his picture story about the boxer Walter Cartier: twenty photographs over seven pages. The same boxer becomes his first film.</p></div><figure class="ev-f frame photo" style="--gw:.72"><img src="assets/kubrick-1949-look.jpg" alt="Stanley Kubrick at about twenty, in a dark suit and tie, a camera in his hands and another round his neck, staring straight at the lens" width="1600" height="1011" loading="lazy"><figcaption class="mono">At work for Look, 1949. Photo: Phillip A. Harrington</figcaption></figure></article>
+      <article class="ev"><p class="ev-y">1951</p><div class="ev-t"><p><em>Day of the Fight</em>, a short film about Cartier. It costs him 3,900 dollars and RKO buys it for 4,000: “They told me that was the most they'd ever paid for a short.” Two more shorts follow, and he gives up his job to make films.</p></div><figure class="ev-f frame bw" style="--gw:.46"><span>Day of<br>the Fight</span></figure></article>
+      <article class="ev"><p class="ev-y">1953</p><div class="ev-t"><p><em>Fear and Desire</em>, his first feature, reaches New York in the spring. He has photographed, edited and directed it himself.</p></div><figure class="ev-f frame bw" style="--gw:.44"><span>First<br>feature</span></figure></article>
+      <article class="ev"><p class="ev-y">1957</p><div class="ev-t"><p>Making <em>Paths of Glory</em> near Munich, he sees the actress Christiane Harlan on German television and hires her for the film's last scene. They marry in 1958, and stay married for the rest of his life.</p></div><figure class="ev-f frame bw" style="--gw:.4"><span>Munich</span></figure></article>
+      <article class="ev"><p class="ev-y">1961</p><div class="ev-t"><p><em>Lolita</em> is his first film made in England. Within a few years he has settled there for good. He once held a pilot's licence; now he will not fly, and crosses the Atlantic by ship.</p></div><figure class="ev-f frame" style="--gw:.42"><span>England</span></figure></article>
+      <article class="ev"><p class="ev-y">1965</p><div class="ev-t"><p>Moves into Abbots Mead, a house in Borehamwood, north of London, near the studios where <em>2001</em> is being built. It is his home until 1979.</p></div><figure class="ev-f frame" style="--gw:.42"><span>Abbots<br>Mead</span></figure></article>
+      <article class="ev"><p class="ev-y">1969</p><div class="ev-t"><p>The effects of <em>2001: A Space Odyssey</em> win the Academy Award for special visual effects. Of his thirteen nominations it is the only one he wins. He is never given the award for directing.</p></div><figure class="ev-f frame" style="--gw:.36"><span>1 of 13</span></figure></article>
+      <article class="ev"><p class="ev-y">1978</p><div class="ev-t"><p>Buys Childwickbury Manor in Hertfordshire. He lives and works there for the rest of his life.</p></div><figure class="ev-f frame photo" style="--gw:.74"><img src="assets/childwickbury-manor-2015.jpg" alt="A long pale country house with tall chimneys behind a lawn and a drive, under a grey sky" width="1600" height="906" loading="lazy"><figcaption class="mono">Childwickbury Manor, 2015. Photo: AnemoneProjectors, CC BY-SA 4.0</figcaption></figure></article>
+      <article class="ev"><p class="ev-y">1997</p><div class="ev-t"><p>The Directors Guild of America gives him its D. W. Griffith Award, and the Venice festival a Golden Lion for his career. He goes to neither. To the Guild he sends a filmed speech from London.</p></div><figure class="ev-f frame" style="--gw:.42"><span>Golden<br>Lion</span></figure></article>
+      <article class="ev"><p class="ev-y">1999</p><div class="ev-t"><p>On 2 March his cut of <em>Eyes Wide Shut</em> is shown in New York to its two stars and the heads of the studio. On Sunday 7 March he dies at home, aged 70. He is buried in the grounds of Childwickbury.</p></div><figure class="ev-f frame" style="--gw:.4"><span>7 March</span></figure></article>
+      <article class="ev"><p class="ev-y">2022</p><div class="ev-t"><p>His archive, more than a thousand boxes, has been at University of the Arts London since 2007. In the poll that <em>Sight and Sound</em> holds every ten years, the world's directors vote <em>2001: A Space Odyssey</em> the greatest film ever made.</p></div><figure class="ev-f frame" style="--gw:.36"><span>No. 1</span></figure></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW HE WORKED ============ -->
+<section class="band ink onset" id="onset" data-sound="hush" data-label="How he worked">
+  <div class="wrap">
+    <p class="kicker mono">In his own words</p>
+    <h2 class="sect-h" data-words>How he worked</h2>
+    <ol class="rules">
+      <li data-fx="x -40vw 0vw .1 .45 out | o 0 1 .1 .4"><b>Chess.</b><span>“What chess teaches you is that you must sit there calmly and think about whether it's really a good idea and whether there are other, better ideas.” On the set of <em>Dr. Strangelove</em> he played George C. Scott between shots, and usually won.</span></li>
+      <li data-fx="x 40vw 0vw .14 .5 out | o 0 1 .14 .45"><b>Takes.</b><span>The legend says a hundred of everything. His answer: “So my thirty takes become a hundred.” Jack Nicholson: “He'll do a scene 50 times and you have to be good to do that.”</span></li>
+      <li data-fx="x -40vw 0vw .18 .55 out | o 0 1 .18 .5"><b>Research.</b><span>For a film about Napoleon that was never made, his office filled 25,000 index cards and collected about 15,000 photographs of locations.</span></li>
+      <li data-fx="x 40vw 0vw .22 .6 out | o 0 1 .22 .55"><b>By sea.</b><span>He had flown light aircraft alone for 160 hours, and then stopped trusting aeroplanes. “So I decided I'd rather travel by sea, and take my chances with the icebergs.”</span></li>
+      <li data-fx="x -40vw 0vw .26 .65 out | o 0 1 .26 .6"><b>Wings.</b><span>On the story of Icarus, in 1997: perhaps the moral is not to stay low. It “might also be thought of as ‘forget the wax and feathers, and do a better job on the wings’.”</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ 01 FEAR AND DESIRE ============ -->
+<section class="chapter ch-raft" id="fear" data-sound="raft" data-title="Fear and Desire" data-year="1953" data-min="62" data-budget="$39–53K" data-gross="—" data-oscars="0/0" data-format="Stanley Kubrick">
+  <div class="scene opener" style="--len:220vh">
+    <div class="stage">
+      <p class="op-meta mono"><span>01</span><span>1953</span><span>62 min</span><span>Black and white</span></p>
+      <h2 class="op-title" data-fx="ls .9em .04em 0 .5 out | bl 26px 0px 0 .42 | o 0 1 0 .3 | o 1 0 .84 .97">Fear and Desire</h2>
+      <i class="op-hz" data-fx="sx 0 1 .08 .55 out | o 1 0 .84 .97" aria-hidden="true"></i>
+      <p class="op-tag" data-fx="o 0 1 .34 .44 | o 1 0 .8 .9">A war that is never named.</p>
+    </div>
+  </div>
+  <div class="wrap body">
+    <p class="logline">Four soldiers come down behind enemy lines and try to get home by raft. Kubrick was twenty-four when it opened. He had photographed it, cut it and directed it himself.</p>
+    <div class="cols">
+      <p>The script was by Howard Sackler and the music by Gerald Fried. The crew was three Mexican labourers, hired to carry the equipment through the San Gabriel Mountains near Los Angeles. It was shot without sound and dubbed afterwards, which he came to call “a big mistake”: the shoot cost about 9,000 dollars and the sound about 30,000 more.</p>
+      <p>The money came mainly from friends and relatives; an uncle who owned drugstores in Los Angeles, Martin Perveler, is credited as associate producer. It was first shown in Venice in August 1952, as <em>Shape of Fear</em>. Two of the four soldiers also play the enemy general and his aide: the men they kill have their own faces. Years later he had the film withdrawn from circulation.</p>
+    </div>
+    <dl class="credits">
+      <div><dt>Photographed, edited and directed by</dt><dd>Stanley Kubrick</dd></div>
+      <div><dt>Screenplay</dt><dd data-people>Howard Sackler</dd></div>
+      <div><dt>Starring</dt><dd data-people>Frank Silvera, Kenneth Harp, Paul Mazursky, Steve Coit, Virginia Leith</dd></div>
+      <div><dt>Music</dt><dd data-people>Gerald Fried</dd></div>
+    </dl>
+  </div>
+  <div class="scene sig" data-scene="raft"><div class="stage"></div></div>
+  <div class="wrap body tail">
+    <ul class="stats">
+      <li><b data-roll>24</b><span>his age when it opened</span></li>
+      <li><b data-roll>3</b><span>people on the crew, hired to carry the equipment</span></li>
+      <li><b data-roll>62</b><span>minutes</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 02 KILLER'S KISS ============ -->
+<section class="chapter ch-roof" id="kiss" data-sound="roof" data-title="Killer's Kiss" data-year="1955" data-min="67" data-budget="$40–75K" data-gross="—" data-oscars="0/0" data-format="Stanley Kubrick">
+  <div class="scene opener" style="--len:220vh">
+    <div class="stage">
+      <p class="op-meta mono"><span>02</span><span>1955</span><span>67 min</span><span>Black and white</span></p>
+      <h2 class="op-title" data-fx="ls .9em .04em 0 .5 out | bl 26px 0px 0 .42 | o 0 1 0 .3 | o 1 0 .84 .97">Killer's Kiss</h2>
+      <i class="op-hz" data-fx="sx 0 1 .08 .55 out | o 1 0 .84 .97" aria-hidden="true"></i>
+      <p class="op-tag" data-fx="o 0 1 .34 .44 | o 1 0 .8 .9">New York, three days.</p>
+    </div>
+  </div>
+  <div class="wrap body">
+    <p class="logline">A boxer at the end of his career falls for the dance-hall hostess in the window opposite, and has to take her away from the man she works for.</p>
+    <div class="cols">
+      <p>He wrote the story, photographed it and cut it himself, on the streets of New York and without permits: Times Square, the old Penn Station, the rooftops. One shot of Broadway was taken from a truck with a hidden camera. As on the first film, the sound was added afterwards.</p>
+      <p>A pharmacist in the Bronx, Morris Bousel, put up 40,000 dollars and was credited as producer. Ruth Sobotka, a dancer and Kubrick's wife that year, dances the ballet in the middle of the film. United Artists bought it, and wanted the happy ending it has.</p>
+    </div>
+    <dl class="credits">
+      <div><dt>Story, photography, editing and direction</dt><dd>Stanley Kubrick</dd></div>
+      <div><dt>Produced by</dt><dd data-people>Morris Bousel, Stanley Kubrick</dd></div>
+      <div><dt>Starring</dt><dd data-people>Jamie Smith, Irene Kane, Frank Silvera, Ruth Sobotka</dd></div>
+      <div><dt>Music</dt><dd data-people>Gerald Fried</dd></div>
+    </dl>
+  </div>
+  <div class="scene sig" data-scene="roof"><div class="stage"></div></div>
+  <div class="wrap body tail">
+    <ul class="stats">
+      <li><b data-roll>67</b><span>minutes</span></li>
+      <li><b data-roll>40</b><span>thousand dollars from a pharmacist in the Bronx</span></li>
+      <li><b data-roll>0</b><span>permits to film in the street</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 03 THE KILLING ============ -->
+<section class="chapter ch-track" id="killing" data-sound="track" data-title="The Killing" data-year="1956" data-min="84" data-budget="$320K" data-gross="—" data-oscars="0/0" data-format="Lucien Ballard">
+  <div class="scene opener" style="--len:220vh">
+    <div class="stage">
+      <p class="op-meta mono"><span>03</span><span>1956</span><span>84 min</span><span>Black and white</span></p>
+      <h2 class="op-title" data-fx="ls .9em .04em 0 .5 out | bl 26px 0px 0 .42 | o 0 1 0 .3 | o 1 0 .84 .97">The Killing</h2>
+      <i class="op-hz" data-fx="sx 0 1 .08 .55 out | o 1 0 .84 .97" aria-hidden="true"></i>
+      <p class="op-tag" data-fx="o 0 1 .34 .44 | o 1 0 .8 .9">One afternoon, told again and again.</p>
+    </div>
+  </div>
+  <div class="wrap body">
+    <p class="logline">Five men plan to rob a racetrack during the seventh race. The film tells the afternoon out of order, going back to follow each man in turn, while a narrator reads out the time.</p>
+    <div class="cols">
+      <p>It was the first of three films he made with the producer James B. Harris. The budget was 320,000 dollars, 200,000 of it from United Artists, and Kubrick took no salary. The racing was filmed at Bay Meadows, near San Francisco.</p>
+      <p>The source was Lionel White's novel <em>Clean Break</em>; the dialogue is by the crime writer Jim Thompson. Lucien Ballard photographed it and Ruth Sobotka designed it. Sterling Hayden leads the gang, and comes back eight years later as the general who starts the war in <em>Dr. Strangelove</em>.</p>
+    </div>
+    <dl class="credits">
+      <div><dt>Screenplay</dt><dd>Stanley Kubrick</dd></div>
+      <div><dt>Dialogue</dt><dd data-people>Jim Thompson</dd></div>
+      <div><dt>Novel</dt><dd>Lionel White</dd></div>
+      <div><dt>Produced by</dt><dd data-people>James B. Harris</dd></div>
+      <div><dt>Starring</dt><dd data-people>Sterling Hayden, Coleen Gray, Vince Edwards, Jay C. Flippen, Elisha Cook Jr., Marie Windsor, Timothy Carey, Joe Turkel</dd></div>
+      <div><dt>Cinematography</dt><dd data-people>Lucien Ballard</dd></div>
+      <div><dt>Music</dt><dd data-people>Gerald Fried</dd></div>
+      <div><dt>Editing</dt><dd data-people>Betty Steinberg</dd></div>
+      <div><dt>Art direction</dt><dd data-people>Ruth Sobotka</dd></div>
+    </dl>
+  </div>
+  <div class="scene sig" data-scene="track"><div class="stage"></div></div>
+  <div class="wrap body tail">
+    <blockquote class="q"><p data-words>“Eh, what's the difference?”</p><cite class="mono">Johnny Clay (Sterling Hayden)</cite></blockquote>
+    <ul class="stats">
+      <li><b data-roll>84</b><span>minutes</span></li>
+      <li><b data-roll>320</b><span>thousand dollars: the budget</span></li>
+      <li><b data-roll>0</b><span>dollars: his own salary</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 04 PATHS OF GLORY ============ -->
+<section class="chapter ch-trench" id="paths" data-sound="trench" data-title="Paths of Glory" data-year="1957" data-min="88" data-budget="$900K" data-gross="—" data-oscars="0/0" data-format="Georg Krause">
+  <div class="scene opener" style="--len:220vh">
+    <div class="stage">
+      <p class="op-meta mono"><span>04</span><span>1957</span><span>88 min</span><span>Black and white</span></p>
+      <h2 class="op-title" data-fx="ls .9em .04em 0 .5 out | bl 26px 0px 0 .42 | o 0 1 0 .3 | o 1 0 .84 .97">Paths of Glory</h2>
+      <i class="op-hz" data-fx="sx 0 1 .08 .55 out | o 1 0 .84 .97" aria-hidden="true"></i>
+      <p class="op-tag" data-fx="o 0 1 .34 .44 | o 1 0 .8 .9">France, 1916.</p>
+    </div>
+  </div>
+  <div class="wrap body">
+    <p class="logline">A French general orders an attack that cannot succeed. When it fails, three soldiers are picked to be shot for cowardice, and their colonel is told to defend them.</p>
+    <div class="cols">
+      <p>From Humphrey Cobb's novel of 1935. Kirk Douglas plays the colonel, and his fee was 350,000 of the film's 900,000 dollars. It was made at the Geiselgasteig studios in Munich, with a château and a battlefield a short drive away, and several hundred German policemen as the French infantry.</p>
+      <p>It was not shown in France until 1975. It was never formally banned there: under diplomatic pressure, it was simply never put before the censor. The girl who sings at the end is billed as Susanne Christian. She is Christiane Harlan, and she married the director the following year.</p>
+    </div>
+    <dl class="credits">
+      <div><dt>Screenplay</dt><dd data-people>Stanley Kubrick, Calder Willingham, Jim Thompson</dd></div>
+      <div><dt>Novel</dt><dd>Humphrey Cobb</dd></div>
+      <div><dt>Produced by</dt><dd data-people>James B. Harris</dd></div>
+      <div><dt>Starring</dt><dd data-people>Kirk Douglas, Ralph Meeker, Adolphe Menjou, George Macready, Wayne Morris, Timothy Carey, Joe Turkel, Christiane Harlan (as Susanne Christian)</dd></div>
+      <div><dt>Cinematography</dt><dd data-people>Georg Krause</dd></div>
+      <div><dt>Music</dt><dd data-people>Gerald Fried</dd></div>
+      <div><dt>Editing</dt><dd data-people>Eva Kroll</dd></div>
+    </dl>
+  </div>
+  <div class="scene sig" data-scene="trench"><div class="stage"></div></div>
+  <div class="wrap body tail">
+    <ul class="stats">
+      <li><b data-roll>88</b><span>minutes</span></li>
+      <li><b data-roll>1975</b><span>the year it was first shown in France</span></li>
+      <li><b data-roll>1992</b><span>added to the US National Film Registry</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 05 SPARTACUS ============ -->
+<section class="chapter ch-legion" id="spartacus" data-sound="legion" data-title="Spartacus" data-year="1960" data-min="197" data-budget="$12M" data-gross="—" data-oscars="4/6" data-format="Russell Metty">
+  <div class="scene opener" style="--len:220vh">
+    <div class="stage">
+      <p class="op-meta mono"><span>05</span><span>1960</span><span>197 min</span><span>Colour, 70mm</span></p>
+      <h2 class="op-title" data-fx="ls .9em .04em 0 .5 out | bl 26px 0px 0 .42 | o 0 1 0 .3 | o 1 0 .84 .97">Spartacus</h2>
+      <i class="op-hz" data-fx="sx 0 1 .08 .55 out | o 1 0 .84 .97" aria-hidden="true"></i>
+      <p class="op-tag" data-fx="o 0 1 .34 .44 | o 1 0 .8 .9">The one film he did not control.</p>
+    </div>
+  </div>
+  <div class="wrap body">
+    <p class="logline">A gladiator leads the slaves of Italy against Rome, and loses.</p>
+    <div class="cols">
+      <p>Kirk Douglas, its star and its producer, dismissed the first director, Anthony Mann, after about two weeks and sent for Kubrick, who was thirty. It was then the most expensive film Hollywood had made: 12 million dollars, 167 days of shooting, and about 8,000 Spanish infantrymen as the Roman army, on a plain near Madrid.</p>
+      <p>The screenplay is by Dalton Trumbo, who had been on the Hollywood blacklist for more than a decade and is credited here under his own name. The film won four Academy Awards. Kubrick called it “the only one of my films over which I did not have complete control”, and never worked that way again.</p>
+    </div>
+    <dl class="credits">
+      <div><dt>Screenplay</dt><dd data-people>Dalton Trumbo</dd></div>
+      <div><dt>Novel</dt><dd>Howard Fast</dd></div>
+      <div><dt>Starring</dt><dd data-people>Kirk Douglas, Laurence Olivier, Jean Simmons, Charles Laughton, Peter Ustinov, Tony Curtis</dd></div>
+      <div><dt>Cinematography</dt><dd data-people>Russell Metty</dd></div>
+      <div><dt>Music</dt><dd data-people>Alex North</dd></div>
+      <div><dt>Editing</dt><dd data-people>Robert Lawrence</dd></div>
+    </dl>
+  </div>
+  <div class="scene sig" data-scene="legion"><div class="stage"></div></div>
+  <div class="wrap body tail">
+    <blockquote class="q"><p data-words>“I'm Spartacus!”</p><cite class="mono">The prisoners, one after another</cite></blockquote>
+    <ul class="stats">
+      <li><b data-roll>4</b><span>Academy Awards, from six nominations</span></li>
+      <li><b data-roll>8000</b><span>Spanish soldiers, about, as the Roman army</span></li>
+      <li><b data-roll>167</b><span>days of shooting</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 06 LOLITA ============ -->
+<section class="chapter ch-road" id="lolita" data-sound="road" data-title="Lolita" data-year="1962" data-min="152" data-budget="$1.9M" data-gross="—" data-oscars="0/1" data-format="Oswald Morris">
+  <div class="scene opener" style="--len:220vh">
+    <div class="stage">
+      <p class="op-meta mono"><span>06</span><span>1962</span><span>152 min</span><span>Black and white</span></p>
+      <h2 class="op-title" data-fx="ls .9em .04em 0 .5 out | bl 26px 0px 0 .42 | o 0 1 0 .3 | o 1 0 .84 .97">Lolita</h2>
+      <i class="op-hz" data-fx="sx 0 1 .08 .55 out | o 1 0 .84 .97" aria-hidden="true"></i>
+      <p class="op-tag" data-fx="o 0 1 .34 .44 | o 1 0 .8 .9">It begins at the end.</p>
+    </div>
+  </div>
+  <div class="wrap body">
+    <p class="logline">A professor from Europe marries a widow in a small American town to be near her young daughter. The film opens with him committing a murder, then goes back four years to show how he came to it.</p>
+    <div class="cols">
+      <p>Vladimir Nabokov is the only credited screenwriter and was nominated for an Academy Award, though little of his own script was used. The ending of his novel was moved to the front of the film. Sue Lyon, who plays the daughter, was fourteen when shooting began.</p>
+      <p>It was Kubrick's first film made in England, at studios in Borehamwood, north of London, with a little background footage shot in America. Peter Sellers plays Clare Quilty under a string of disguises. Two years later he was back, in three parts at once.</p>
+    </div>
+    <dl class="credits">
+      <div><dt>Screenplay and novel</dt><dd>Vladimir Nabokov</dd></div>
+      <div><dt>Produced by</dt><dd data-people>James B. Harris</dd></div>
+      <div><dt>Starring</dt><dd data-people>James Mason, Shelley Winters, Sue Lyon, Peter Sellers</dd></div>
+      <div><dt>Cinematography</dt><dd data-people>Oswald Morris</dd></div>
+      <div><dt>Music</dt><dd data-people>Nelson Riddle</dd></div>
+      <div><dt>Editing</dt><dd data-people>Anthony Harvey</dd></div>
+    </dl>
+  </div>
+  <div class="scene sig" data-scene="road"><div class="stage"></div></div>
+  <div class="wrap body tail">
+    <ul class="stats">
+      <li><b data-roll>152</b><span>minutes</span></li>
+      <li><b data-roll>1</b><span>Academy Award nomination, for the screenplay</span></li>
+      <li><b data-roll>4</b><span>years earlier: where the story starts again</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 07 DR. STRANGELOVE ============ -->
+<section class="chapter ch-warroom" id="strangelove" data-sound="warroom" data-title="Dr. Strangelove" data-year="1964" data-min="95" data-budget="$1.8M" data-gross="$9.4M" data-oscars="0/4" data-format="Gilbert Taylor">
+  <div class="scene opener" style="--len:220vh">
+    <div class="stage">
+      <p class="op-meta mono"><span>07</span><span>1964</span><span>95 min</span><span>Black and white</span></p>
+      <h2 class="op-title" data-fx="ls .9em .04em 0 .5 out | bl 26px 0px 0 .42 | o 0 1 0 .3 | o 1 0 .84 .97">Dr. Strangelove</h2>
+      <i class="op-hz" data-fx="sx 0 1 .08 .55 out | o 1 0 .84 .97" aria-hidden="true"></i>
+      <p class="op-tag" data-fx="o 0 1 .34 .44 | o 1 0 .8 .9">or: How I Learned to Stop Worrying and Love the Bomb.</p>
+    </div>
+  </div>
+  <div class="wrap body">
+    <p class="logline">An American general sends his bombers to attack the Soviet Union. For an hour and a half, everyone in power tries to call them back.</p>
+    <div class="cols">
+      <p>It comes from a serious thriller, Peter George's <em>Red Alert</em>, and plays it as comedy. Peter Sellers has three parts: a British officer, the American President, and the President's German adviser. He was to have played the bomber pilot as well, until he sprained an ankle and Slim Pickens was sent for.</p>
+      <p>Ken Adam designed the War Room: a concrete bunker 130 feet long and 35 high, with a round table 22 feet across. The film was meant to end there in a custard-pie fight, which Kubrick shot and then cut as “farce and not consistent with the satiric tone”. A preview had been set for 22 November 1963, the day President Kennedy was killed. The film opened the next January.</p>
+    </div>
+    <dl class="credits">
+      <div><dt>Screenplay</dt><dd data-people>Stanley Kubrick, Terry Southern, Peter George</dd></div>
+      <div><dt>Novel</dt><dd>Peter George</dd></div>
+      <div><dt>Starring</dt><dd data-people>Peter Sellers, George C. Scott, Sterling Hayden, Keenan Wynn, Slim Pickens, Tracy Reed</dd></div>
+      <div><dt>Cinematography</dt><dd data-people>Gilbert Taylor</dd></div>
+      <div><dt>Music</dt><dd data-people>Laurie Johnson</dd></div>
+      <div><dt>Editing</dt><dd data-people>Anthony Harvey</dd></div>
+      <div><dt>Production design</dt><dd data-people>Ken Adam</dd></div>
+    </dl>
+  </div>
+  <div class="scene sig" data-scene="warroom"><div class="stage"></div></div>
+  <div class="wrap body tail">
+    <blockquote class="q"><p data-words>“Gentlemen, you can't fight in here! This is the War Room!”</p><cite class="mono">President Merkin Muffley (Peter Sellers)</cite></blockquote>
+    <ul class="stats">
+      <li><b data-roll>3</b><span>parts played by Peter Sellers</span></li>
+      <li><b data-roll>4</b><span>Academy Award nominations</span></li>
+      <li><b data-roll>22</b><span>feet across: the War Room table</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 08 2001: A SPACE ODYSSEY ============ -->
+<section class="chapter ch-monolith" id="odyssey" data-sound="monolith" data-title="2001: A Space Odyssey" data-year="1968" data-min="149" data-budget="$10.5–12M" data-gross="$60.5M" data-oscars="1/4" data-format="Geoffrey Unsworth">
+  <div class="scene opener" style="--len:220vh">
+    <div class="stage">
+      <p class="op-meta mono"><span>08</span><span>1968</span><span>149 min</span><span>Colour, 70mm</span></p>
+      <h2 class="op-title" data-fx="ls .9em .04em 0 .5 out | bl 26px 0px 0 .42 | o 0 1 0 .3 | o 1 0 .84 .97">2001: A Space Odyssey</h2>
+      <i class="op-hz" data-fx="sx 0 1 .08 .55 out | o 1 0 .84 .97" aria-hidden="true"></i>
+      <p class="op-tag" data-fx="o 0 1 .34 .44 | o 1 0 .8 .9">The Dawn of Man.</p>
+    </div>
+  </div>
+  <div class="wrap body">
+    <p class="logline">A black slab appears among a band of apes. Another is dug up on the Moon, where it was buried four million years ago. A ship is sent after its signal, to Jupiter.</p>
+    <div class="cols">
+      <p>Kubrick wrote it with Arthur C. Clarke, starting from Clarke's story “The Sentinel”; the novel was written alongside the script. The first words are spoken about 25 minutes in and the last about 23 minutes before the end, and by Kubrick's count there are “only forty minutes of dialogue” in the whole film. The music is concert music that already existed.</p>
+      <p>The Dawn of Man was shot in a studio, by front projection on a screen 40 feet by 110. The ship's centrifuge was a real wheel, 38 feet across and weighing 30 tons, built by Vickers-Armstrong. Douglas Trumbull built the slit-scan machine for the Stargate. The film opened in Washington on 2 April 1968, and Kubrick then cut about 19 minutes from it. Its effects won him the only Academy Award he ever received.</p>
+    </div>
+    <dl class="credits">
+      <div><dt>Screenplay</dt><dd data-people>Stanley Kubrick, Arthur C. Clarke</dd></div>
+      <div><dt>Starring</dt><dd data-people>Keir Dullea, Gary Lockwood, William Sylvester, Daniel Richter, Leonard Rossiter, Douglas Rain (voice of HAL 9000)</dd></div>
+      <div><dt>Cinematography</dt><dd data-people>Geoffrey Unsworth, John Alcott (additional photography)</dd></div>
+      <div><dt>Editing</dt><dd data-people>Ray Lovejoy</dd></div>
+      <div><dt>Production design</dt><dd data-people>Tony Masters, Harry Lange, Ernie Archer</dd></div>
+      <div><dt>Music</dt><dd>Johann Strauss II, Richard Strauss, Aram Khachaturian, György Ligeti</dd></div>
+    </dl>
+  </div>
+  <div class="scene sig" data-scene="monolith"><div class="stage"></div></div>
+  <div class="wrap body tail">
+    <blockquote class="q"><p data-words>“I'm sorry, Dave. I'm afraid I can't do that.”</p><cite class="mono">HAL 9000 (voice of Douglas Rain)</cite></blockquote>
+    <ul class="stats">
+      <li><b data-roll>1</b><span>Academy Award: the only one he won himself</span></li>
+      <li><b data-roll>38</b><span>feet: the diameter of the centrifuge</span></li>
+      <li><b data-roll>19</b><span>minutes, about, cut after the premiere</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 09 A CLOCKWORK ORANGE ============ -->
+<section class="chapter ch-ludovico" id="clockwork" data-sound="ludovico" data-title="A Clockwork Orange" data-year="1971" data-min="136" data-budget="$2.2M" data-gross="$26.6M" data-oscars="0/4" data-format="John Alcott">
+  <div class="scene opener" style="--len:220vh">
+    <div class="stage">
+      <p class="op-meta mono"><span>09</span><span>1971</span><span>136 min</span><span>Colour</span></p>
+      <h2 class="op-title" data-fx="ls .9em .04em 0 .5 out | bl 26px 0px 0 .42 | o 0 1 0 .3 | o 1 0 .84 .97">A Clockwork Orange</h2>
+      <i class="op-hz" data-fx="sx 0 1 .08 .55 out | o 1 0 .84 .97" aria-hidden="true"></i>
+      <p class="op-tag" data-fx="o 0 1 .34 .44 | o 1 0 .8 .9">A bit of the old ultra-violence.</p>
+    </div>
+  </div>
+  <div class="wrap body">
+    <p class="logline">Alex likes violence and Beethoven. The state catches him and cures him of the first, and by accident of the second.</p>
+    <div class="cols">
+      <p>From Anthony Burgess's novel of 1962, told in Nadsat, a slang of Russian, English and rhyming slang. Kubrick wrote the screenplay alone, and had almost finished it before he read the edition with the novel's extra last chapter. Nearly all of it was shot on location around London: Thamesmead, Brunel University, a shop in Chelsea.</p>
+      <p>In the cure scene Malcolm McDowell's eyes really are clamped open, and the man with the dropper is a real doctor; one cornea was scratched all the same. The synthesiser score is by Wendy Carlos. The film was rated X in the United States. In Britain, Kubrick had it withdrawn in 1973, and it was not shown there again until after his death.</p>
+    </div>
+    <dl class="credits">
+      <div><dt>Screenplay</dt><dd>Stanley Kubrick</dd></div>
+      <div><dt>Novel</dt><dd>Anthony Burgess</dd></div>
+      <div><dt>Starring</dt><dd data-people>Malcolm McDowell, Patrick Magee, Michael Bates, Warren Clarke, Adrienne Corri, Miriam Karlin, Philip Stone</dd></div>
+      <div><dt>Cinematography</dt><dd data-people>John Alcott</dd></div>
+      <div><dt>Music</dt><dd data-people>Wendy Carlos</dd></div>
+      <div><dt>Editing</dt><dd data-people>Bill Butler</dd></div>
+      <div><dt>Production design</dt><dd data-people>John Barry</dd></div>
+      <div><dt>Costumes</dt><dd data-people>Milena Canonero</dd></div>
+    </dl>
+  </div>
+  <div class="scene sig" data-scene="ludovico"><div class="stage"></div></div>
+  <div class="wrap body tail">
+    <blockquote class="q"><p data-words>“I was cured, all right.”</p><cite class="mono">Alex (Malcolm McDowell)</cite></blockquote>
+    <ul class="stats">
+      <li><b data-roll>4</b><span>Academy Award nominations</span></li>
+      <li><b data-roll>1973</b><span>the year he had it withdrawn in Britain</span></li>
+      <li><b data-roll>136</b><span>minutes</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 10 BARRY LYNDON ============ -->
+<section class="chapter ch-candle" id="lyndon" data-sound="candle" data-title="Barry Lyndon" data-year="1975" data-min="185" data-budget="$11M" data-gross="$20M" data-oscars="4/7" data-format="John Alcott">
+  <div class="scene opener" style="--len:220vh">
+    <div class="stage">
+      <p class="op-meta mono"><span>10</span><span>1975</span><span>185 min</span><span>Colour</span></p>
+      <h2 class="op-title" data-fx="ls .9em .04em 0 .5 out | bl 26px 0px 0 .42 | o 0 1 0 .3 | o 1 0 .84 .97">Barry Lyndon</h2>
+      <i class="op-hz" data-fx="sx 0 1 .08 .55 out | o 1 0 .84 .97" aria-hidden="true"></i>
+      <p class="op-tag" data-fx="o 0 1 .34 .44 | o 1 0 .8 .9">By candlelight.</p>
+    </div>
+  </div>
+  <div class="wrap body">
+    <p class="logline">An Irish nobody fights, cheats and marries his way to a title and a fortune in the eighteenth century, and loses both.</p>
+    <div class="cols">
+      <p>From Thackeray's novel of 1844. It was shot over some 300 days, from the spring of 1973 to early 1974, mainly in Ireland and then in England, Scotland and Germany, in real houses: Powerscourt, Castle Howard, Wilton. The clothes, Kubrick said, were “all copied from drawings and paintings of the period”.</p>
+      <p>For the rooms lit only by candles he found lenses with an aperture of f/0.7, from a group of ten that Zeiss had made for NASA. With them John Alcott photographed those scenes by the candles alone, with no other light. The film won four Academy Awards: for its photography, its art direction, its costumes and the adaptation of its music.</p>
+    </div>
+    <dl class="credits">
+      <div><dt>Screenplay</dt><dd>Stanley Kubrick</dd></div>
+      <div><dt>Novel</dt><dd>William Makepeace Thackeray</dd></div>
+      <div><dt>Executive producer</dt><dd data-people>Jan Harlan</dd></div>
+      <div><dt>Starring</dt><dd data-people>Ryan O'Neal, Marisa Berenson, Patrick Magee, Hardy Krüger, Leon Vitali, Leonard Rossiter, Philip Stone, Michael Hordern (narrator)</dd></div>
+      <div><dt>Cinematography</dt><dd data-people>John Alcott</dd></div>
+      <div><dt>Music</dt><dd data-people>Leonard Rosenman (adaptation)</dd></div>
+      <div><dt>Editing</dt><dd data-people>Tony Lawson</dd></div>
+      <div><dt>Production design</dt><dd data-people>Ken Adam</dd></div>
+      <div><dt>Art direction</dt><dd data-people>Roy Walker</dd></div>
+      <div><dt>Costumes</dt><dd data-people>Milena Canonero, Ulla-Britt Söderlund</dd></div>
+    </dl>
+  </div>
+  <div class="scene sig" data-scene="candle"><div class="stage"></div></div>
+  <div class="wrap body tail">
+    <figure class="plate"><img src="assets/zeiss-planar-f07-lens.jpg" alt="A large squat camera lens mounted on the front of a film camera, in a museum case" width="1066" height="1600" loading="lazy"><figcaption class="mono">One of the Zeiss f/0.7 lenses, on its camera, shown in San Francisco in 2016. Photo: Gbentinck, CC BY-SA 4.0</figcaption></figure>
+    <ul class="stats">
+      <li><b data-roll>4</b><span>Academy Awards, from seven nominations</span></li>
+      <li><b>f/<i data-roll>0.7</i></b><span>the lenses for the candlelit rooms</span></li>
+      <li><b data-roll>300</b><span>days of shooting, about</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 11 THE SHINING ============ -->
+<section class="chapter ch-overlook" id="shining" data-sound="overlook" data-title="The Shining" data-year="1980" data-min="144" data-budget="$19M" data-gross="$47.2M" data-oscars="0/0" data-format="John Alcott">
+  <div class="scene opener" style="--len:220vh">
+    <div class="stage">
+      <p class="op-meta mono"><span>11</span><span>1980</span><span>144 min</span><span>Colour</span></p>
+      <h2 class="op-title" data-fx="ls .9em .04em 0 .5 out | bl 26px 0px 0 .42 | o 0 1 0 .3 | o 1 0 .84 .97">The Shining</h2>
+      <i class="op-hz" data-fx="sx 0 1 .08 .55 out | o 1 0 .84 .97" aria-hidden="true"></i>
+      <p class="op-tag" data-fx="o 0 1 .34 .44 | o 1 0 .8 .9">Closing day.</p>
+    </div>
+  </div>
+  <div class="wrap body">
+    <p class="logline">A writer takes his wife and their son to look after an empty hotel in the mountains through the winter. The hotel has had caretakers before.</p>
+    <div class="cols">
+      <p>From Stephen King's novel of 1977, rewritten with the novelist Diane Johnson. The hotel was built on the stages at Elstree; its outside is Timberline Lodge on Mount Hood, in Oregon, whose owners asked for the haunted room to be renumbered from 217, in case no guest would sleep in it again. The topiary animals of the novel became a hedge maze.</p>
+      <p>Garrett Brown, who invented the Steadicam, operated it himself, and the camera could follow a child on a tricycle from just behind his head. On 24 January 1979 a fire destroyed one of the main sets. The photograph at the end is a real one from 1921, with Jack Nicholson's face put into it. The film received no Academy Award nominations.</p>
+    </div>
+    <dl class="credits">
+      <div><dt>Screenplay</dt><dd data-people>Stanley Kubrick, Diane Johnson</dd></div>
+      <div><dt>Novel</dt><dd>Stephen King</dd></div>
+      <div><dt>Executive producer</dt><dd data-people>Jan Harlan</dd></div>
+      <div><dt>Starring</dt><dd data-people>Jack Nicholson, Shelley Duvall, Danny Lloyd, Scatman Crothers, Barry Nelson, Philip Stone, Joe Turkel</dd></div>
+      <div><dt>Cinematography</dt><dd data-people>John Alcott</dd></div>
+      <div><dt>Steadicam</dt><dd data-people>Garrett Brown</dd></div>
+      <div><dt>Music</dt><dd data-people>Wendy Carlos, Rachel Elkind</dd></div>
+      <div><dt>Editing</dt><dd data-people>Ray Lovejoy</dd></div>
+      <div><dt>Production design</dt><dd data-people>Roy Walker</dd></div>
+      <div><dt>Costumes</dt><dd data-people>Milena Canonero</dd></div>
+    </dl>
+  </div>
+  <div class="scene sig" data-scene="overlook"><div class="stage"></div></div>
+  <div class="wrap body tail">
+    <figure class="plate"><img src="assets/timberline-lodge.jpg" alt="A large timber and stone lodge with a steep roof below a snow-covered mountain, in an old black and white photograph" width="1600" height="1075" loading="lazy"><figcaption class="mono">Timberline Lodge, Mount Hood, Oregon: the outside of the hotel. Photo: US Forest Service, undated, public domain</figcaption></figure>
+    <ul class="stats">
+      <li><b data-roll>237</b><span>the room. In the novel it is 217</span></li>
+      <li><b data-roll>1921</b><span>the date under the last photograph</span></li>
+      <li><b data-roll>0</b><span>Academy Award nominations</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 12 FULL METAL JACKET ============ -->
+<section class="chapter ch-corps" id="jacket" data-sound="corps" data-title="Full Metal Jacket" data-year="1987" data-min="116" data-budget="$17M" data-gross="$46.4M" data-oscars="0/1" data-format="Douglas Milsome">
+  <div class="scene opener" style="--len:220vh">
+    <div class="stage">
+      <p class="op-meta mono"><span>12</span><span>1987</span><span>116 min</span><span>Colour</span></p>
+      <h2 class="op-title" data-fx="ls .9em .04em 0 .5 out | bl 26px 0px 0 .42 | o 0 1 0 .3 | o 1 0 .84 .97">Full Metal Jacket</h2>
+      <i class="op-hz" data-fx="sx 0 1 .08 .55 out | o 1 0 .84 .97" aria-hidden="true"></i>
+      <p class="op-tag" data-fx="o 0 1 .34 .44 | o 1 0 .8 .9">Two halves.</p>
+    </div>
+  </div>
+  <div class="wrap body">
+    <p class="logline">Eight weeks of Marine training on Parris Island. Then the same recruits in Vietnam, in the battle for the city of Hue.</p>
+    <div class="cols">
+      <p>From Gustav Hasford's novel <em>The Short-Timers</em>, written with Hasford and Michael Herr. R. Lee Ermey was hired as technical adviser and ended up playing the drill instructor. Kubrick credited him with about half of his own dialogue, and said he “averaged eight or nine takes”.</p>
+      <p>All of it was shot in England. Parris Island is Bassingbourn Barracks. Hue is the derelict gasworks at Beckton, in east London, where a wrecking ball worked for weeks while the art director chose each hole, and 200 palm trees were brought from Spain. The score is by Abigail Mead, who is Vivian Kubrick, his daughter.</p>
+    </div>
+    <dl class="credits">
+      <div><dt>Screenplay</dt><dd data-people>Stanley Kubrick, Michael Herr, Gustav Hasford</dd></div>
+      <div><dt>Novel</dt><dd>Gustav Hasford</dd></div>
+      <div><dt>Executive producer</dt><dd data-people>Jan Harlan</dd></div>
+      <div><dt>Starring</dt><dd data-people>Matthew Modine, Adam Baldwin, Vincent D'Onofrio, R. Lee Ermey, Dorian Harewood, Arliss Howard</dd></div>
+      <div><dt>Cinematography</dt><dd data-people>Douglas Milsome</dd></div>
+      <div><dt>Music</dt><dd data-people>Vivian Kubrick (as Abigail Mead)</dd></div>
+      <div><dt>Editing</dt><dd data-people>Martin Hunter</dd></div>
+      <div><dt>Production design</dt><dd data-people>Anton Furst</dd></div>
+    </dl>
+  </div>
+  <div class="scene sig" data-scene="corps"><div class="stage"></div></div>
+  <div class="wrap body tail">
+    <figure class="plate"><img src="assets/beckton-gas-works-1996.jpg" alt="Two tall derelict brick and concrete industrial buildings with broken windows on waste ground" width="1600" height="1048" loading="lazy"><figcaption class="mono">What was left of Beckton Gas Works in 1996, nine years after it played Hue. Photo: Ben Brooksbank, CC BY-SA 2.0</figcaption></figure>
+    <ul class="stats">
+      <li><b data-roll>200</b><span>palm trees brought from Spain</span></li>
+      <li><b data-roll>0</b><span>days of shooting outside England</span></li>
+      <li><b data-roll>1</b><span>Academy Award nomination, for the screenplay</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ TWELVE YEARS ============ -->
+<section class="band quiet" id="quiet" data-sound="hush" data-label="Twelve years">
+  <div class="scene" style="--len:480vh">
+    <div class="stage">
+      <ol class="quiet-years" aria-label="1988 to 1998">
+        <li data-fx="o 0 1 .03 .06 | o 1 .16 .09 .15">1988</li>
+        <li data-fx="o 0 1 .1 .13 | o 1 .16 .16 .22">1989</li>
+        <li data-fx="o 0 1 .17 .2 | o 1 .16 .23 .29">1990</li>
+        <li data-fx="o 0 1 .24 .27 | o 1 .16 .3 .36">1991</li>
+        <li data-fx="o 0 1 .31 .34 | o 1 .16 .37 .43">1992</li>
+        <li data-fx="o 0 1 .38 .41 | o 1 .16 .44 .5">1993</li>
+        <li data-fx="o 0 1 .45 .48 | o 1 .16 .51 .57">1994</li>
+        <li data-fx="o 0 1 .52 .55 | o 1 .16 .58 .64">1995</li>
+        <li data-fx="o 0 1 .59 .62 | o 1 .16 .65 .71">1996</li>
+        <li data-fx="o 0 1 .66 .69 | o 1 .16 .72 .78">1997</li>
+        <li data-fx="o 0 1 .73 .76 | o 1 .16 .79 .85">1998</li>
+      </ol>
+      <p class="quiet-line" data-fx="o 0 1 .04 .1 | o 1 0 .26 .31">After <em>Full Metal Jacket</em> he does not release a film for twelve years.</p>
+      <p class="quiet-line" data-fx="o 0 1 .33 .39 | o 1 0 .52 .57">He prepares <em>Aryan Papers</em>, from a novel about a boy hiding in wartime Poland, casts it, and sets it aside.</p>
+      <p class="quiet-line" data-fx="o 0 1 .59 .65 | o 1 0 .76 .81">He develops <em>A.I.</em> for years, and in 1995 hands it to Steven Spielberg.</p>
+      <p class="quiet-line" data-fx="o 0 1 .84 .9">Then he makes one more.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 13 EYES WIDE SHUT ============ -->
+<section class="chapter ch-fidelio" id="eyes" data-sound="fidelio" data-title="Eyes Wide Shut" data-year="1999" data-min="159" data-budget="$65M" data-gross="$55.7M" data-oscars="0/0" data-format="Larry Smith">
+  <div class="scene opener" style="--len:220vh">
+    <div class="stage">
+      <p class="op-meta mono"><span>13</span><span>1999</span><span>159 min</span><span>Colour</span></p>
+      <h2 class="op-title" data-fx="ls .9em .04em 0 .5 out | bl 26px 0px 0 .42 | o 0 1 0 .3 | o 1 0 .84 .97">Eyes Wide Shut</h2>
+      <i class="op-hz" data-fx="sx 0 1 .08 .55 out | o 1 0 .84 .97" aria-hidden="true"></i>
+      <p class="op-tag" data-fx="o 0 1 .34 .44 | o 1 0 .8 .9">A dream story.</p>
+    </div>
+  </div>
+  <div class="wrap body">
+    <p class="logline">A New York doctor, told by his wife about a man she once wanted, walks out into the night and talks his way into a masked gathering he was never meant to see.</p>
+    <div class="cols">
+      <p>From Arthur Schnitzler's <em>Traumnovelle</em> of 1926, moved from Vienna to New York and written with Frederic Raphael. Kubrick had New York built at Pinewood: four blocks of Manhattan fronts. The house of the masked ball is Mentmore Towers outside, and Elveden Hall and Highclere Castle inside. In the novella the password is “Denmark”. Here it is “Fidelio”.</p>
+      <p>Guinness World Records lists it as the longest constant film shoot: 46 weeks without a break, inside a production of more than 15 months. Larry Smith lit much of it with the Christmas lights themselves. On 2 March 1999 the cut was shown in New York to Tom Cruise, Nicole Kidman and the heads of the studio. Kubrick died five days later.</p>
+    </div>
+    <dl class="credits">
+      <div><dt>Screenplay</dt><dd data-people>Stanley Kubrick, Frederic Raphael</dd></div>
+      <div><dt>Novella</dt><dd>Arthur Schnitzler</dd></div>
+      <div><dt>Executive producer</dt><dd data-people>Jan Harlan</dd></div>
+      <div><dt>Starring</dt><dd data-people>Tom Cruise, Nicole Kidman, Sydney Pollack, Marie Richardson, Todd Field, Leon Vitali</dd></div>
+      <div><dt>Cinematography</dt><dd data-people>Larry Smith</dd></div>
+      <div><dt>Music</dt><dd data-people>Jocelyn Pook</dd></div>
+      <div><dt>Editing</dt><dd data-people>Nigel Galt</dd></div>
+      <div><dt>Production design</dt><dd data-people>Les Tomkins, Roy Walker</dd></div>
+      <div><dt>Costumes</dt><dd data-people>Marit Allen</dd></div>
+    </dl>
+  </div>
+  <div class="scene sig" data-scene="fidelio"><div class="stage"></div></div>
+  <div class="wrap body tail">
+    <ul class="stats">
+      <li><b data-roll>46</b><span>weeks of shooting without a break</span></li>
+      <li><b data-roll>12</b><span>years since his last film</span></li>
+      <li><b data-roll>5</b><span>days between the screening and his death</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ THE COMPANY ============ -->
+<section class="band ink company" id="company" data-sound="hush" data-label="The company">
+  <div class="scene co" data-scene="company" data-rest="1" style="--len:660vh">
+    <div class="stage">
+      <div class="co-head">
+        <div>
+          <p class="kicker mono">Directed by Stanley Kubrick, with</p>
+          <h2 class="co-h">The company he kept</h2>
+        </div>
+        <p class="co-now"><b id="co-year">1953</b><span id="co-film">Fear and Desire</span><i class="mono"><span id="co-n">0</span> regulars so far</i></p>
+      </div>
+      <p class="co-ghost" id="co-ghost" aria-hidden="true">Fear and Desire</p>
+      <ol class="crew" id="crew"></ol>
+      <ol class="co-films mono" id="co-films" aria-hidden="true"></ol>
+      <p class="co-note mono">Everyone credited on two films or more, counted from the credits on this page. Scroll to run the films; each block is one film.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FILMOGRAPHY ============ -->
+<section class="band paper films" id="films" data-sound="hush" data-label="Filmography">
+  <div class="wrap">
+    <p class="kicker mono">Filmography</p>
+    <h2 class="sect-h" data-words>Thirteen films, end to end</h2>
+    <div class="tbl-wrap"><table class="tbl" id="tbl"><thead><tr><th>No.</th><th>Film</th><th>Year</th><th>Minutes</th><th>Photographed by</th><th>Budget</th><th>US box office</th><th>Oscars</th></tr></thead><tbody></tbody><tfoot></tfoot></table></div>
+    <p class="note mono">Budgets are the figures Kubrick or the trade press gave at the time; where two sources disagree, both ends are shown. US box office is the domestic total at Box Office Mojo or The Numbers, re-releases included; there is no reliable figure for the films before 1964. <em>Eyes Wide Shut</em> took 162.6 million dollars worldwide. Oscars are wins of nominations. The running time of <em>2001</em> includes its overture and intermission music; <em>The Shining</em> is the American cut.</p>
+  </div>
+</section>
+
+<!-- ============ NEVER MADE ============ -->
+<section class="band ink next" id="unmade" data-sound="hush" data-label="Never made">
+  <div class="wrap">
+    <p class="kicker mono">Researched, written, cast, and left</p>
+    <h2 class="sect-h" data-words>The films he did not make</h2>
+    <ul class="next-list">
+      <li><b>Napoleon</b><span>Researched from 1967, with a screenplay delivered in September 1969. MGM pulled out, then United Artists. The research was published in 2009, in ten volumes.</span></li>
+      <li><b>Aryan Papers</b><span>From Louis Begley's novel <em>Wartime Lies</em>. Prepared and cast in the early 1990s, then set aside.</span></li>
+      <li><b>A.I. Artificial Intelligence</b><span>From Brian Aldiss's story “Supertoys Last All Summer Long”. He handed it to Steven Spielberg in 1995, and it was released in 2001.</span></li>
+      <li><b>One-Eyed Jacks</b><span>A western for Marlon Brando. He left after several months: “It had just become obvious to me that Brando wanted to direct the movie.”</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ CREDITS ============ -->
+<footer class="band ink credits-page" id="credits" data-sound="hush" data-label="Credits">
+  <div class="wrap">
+    <p class="end-word" data-fx="ls .5em .04em 0 .5 out | o 0 1 0 .3">The End</p>
+    <div class="end-cols">
+      <div>
+        <p class="kicker mono">About this page</p>
+        <p>An unofficial tribute made by a fan. It is not affiliated with Stanley Kubrick's family or estate, or with any studio or distributor of his films. No film stills or posters are used: every scene here is drawn by your browser in code, and the sound is made there too. It is a sister page of <a href="https://ibrahimfneich.github.io/nolan-life/">Nolan Life</a> and <a href="https://ibrahimfneich.github.io/villeneuve-life/">Villeneuve Life</a>. All three owe their shape to <a href="https://kubrick.life/" target="_blank" rel="noopener">kubrick.life</a>, which is a different site made by other people. This page is not connected with it.</p>
+        <p class="kicker mono end-gap">Privacy notice</p>
+        <p>This page keeps nothing on your device and counts no visits. Two companies see your address when you open it: GitHub, which hosts the page, and Google, which serves the three typefaces (Jost, Newsreader and IBM Plex Mono, each under the SIL Open Font License).</p>
+        <button class="ver-btn mono" id="ver" type="button">Version</button>
+      </div>
+      <div>
+        <p class="kicker mono">Photographs</p>
+        <p>From Wikimedia Commons, resized, and shown here in black and white. Two are from the Look Magazine Photograph Collection at the Library of Congress, whose owner gave its rights to the public: <a href="https://commons.wikimedia.org/wiki/File:Stanley_Kubrick_(1949_portrait_by_Phillip_Harrington).jpg" target="_blank" rel="noopener">Kubrick in 1949</a> by Phillip A. Harrington, and <a href="https://commons.wikimedia.org/wiki/File:Chicago%E2%80%94City_of_Contrasts_(1949_photograph_by_Stanley_Kubrick).jpg" target="_blank" rel="noopener">State Street, Chicago, 1949</a> by Stanley Kubrick. <a href="https://commons.wikimedia.org/wiki/File:Timberline_Lodge_(23934744525).jpg" target="_blank" rel="noopener">Timberline Lodge</a> is a US Forest Service photograph, in the public domain. The others: <a href="https://commons.wikimedia.org/wiki/File:Stanley_Kubrick_The_Exhibition_-_LACMA_-_Chess_set_(8998513443).jpg" target="_blank" rel="noopener">the chess set</a> by Matthew J. Cotter, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Childwickbury_Manor.JPG" target="_blank" rel="noopener">Childwickbury Manor</a> by AnemoneProjectors, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Zeiss_Planar_50mm_F0.7_lens_attached_to_camera..jpg" target="_blank" rel="noopener">the Zeiss lens</a> by Gbentinck, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Beckton_Gas_Works-_remains_of_retort-houses,_1996_(geograph_4675247).jpg" target="_blank" rel="noopener">Beckton Gas Works</a> by Ben Brooksbank, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>. The resized copies carry the same licences.</p>
+      </div>
+      <div>
+        <p class="kicker mono">Sources</p>
+        <p>The Stanley Kubrick Archive at University of the Arts London; the Academy Awards database; the Library of Congress; the BFI and <em>Sight and Sound</em>; the Directors Guild of America; <em>American Cinematographer</em>; Turner Classic Movies; Box Office Mojo and The Numbers; Guinness World Records; Kubrick's interviews with <em>Playboy</em> (1968), Joseph Gelmis (1969), Michel Ciment, <em>Newsweek</em> (1980) and <em>Rolling Stone</em> (1987); the <em>New York Times</em> and the <em>Guardian</em>; Wikipedia's film and biography entries. Film quotes are dialogue and title cards. The tunes heard here are by Johann Strauss II, Richard Strauss and Beethoven, with the chant “Dies irae”: all long out of copyright, and played by your browser.</p>
+      </div>
+    </div>
+    <p class="mono end-k">Total running time of this tribute: however long you scrolled.</p>
+  </div>
+</footer>
+
+</main>
+
+<script src="scenes/core.js"></script>
+<script src="scenes/cover.js"></script>
+<script src="scenes/raft.js"></script>
+<script src="scenes/roof.js"></script>
+<script src="scenes/track.js"></script>
+<script src="scenes/trench.js"></script>
+<script src="scenes/legion.js"></script>
+<script src="scenes/road.js"></script>
+<script src="scenes/warroom.js"></script>
+<script src="scenes/monolith.js"></script>
+<script src="scenes/ludovico.js"></script>
+<script src="scenes/candle.js"></script>
+<script src="scenes/overlook.js"></script>
+<script src="scenes/corps.js"></script>
+<script src="scenes/fidelio.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
