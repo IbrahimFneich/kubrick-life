@@ -75,8 +75,9 @@ menu.addEventListener('click', (e) => { if (e.target === menu || e.target.closes
 
 // ---------- version and release notes ----------
 // Every change that ships raises VER and adds its note at the top of NOTES. tools/check.cjs fails when they disagree.
-const VER = '1.1.0';
+const VER = '1.2.0';
 const NOTES = [
+  ['1.2.0', '2026-12-29', ['Every film now closes on what happened around it: pictures of the real places and objects, one story from the making, and its awards.', 'Two new parts about the man: At home, and Honours.']],
   ['1.1.0', '2026-12-29', ['Every film now opens on a title made for it: neon for Killer’s Kiss, an army standing in the shape of the name for Spartacus, streaks of light for 2001, a mirror for The Shining, a stencil for Full Metal Jacket, and eight more.']],
   ['1.0.0', '2026-12-29', ['First version: thirteen films, each with its own scroll scene and its own sound.', 'A life in dates, how he worked, the twelve years before the last film, the people he kept working with, the filmography and the films he did not make.']],
 ];
