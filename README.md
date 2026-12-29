@@ -31,7 +31,7 @@ Then open http://127.0.0.1:8114/.
 | `scenes/cover.js` | The cover: a gallery with one vanishing point |
 | `scenes/<name>.js` | One file per film: its scroll scene and its sound |
 | `scenes/titles.js` | The thirteen film titles: each chapter opens on a title drawn for its own film |
-| `assets/` | Seven photographs from Wikimedia Commons, credited at the foot of the page |
+| `assets/` | Forty photographs from Wikimedia Commons, credited at the foot of the page |
 | `tools/` | Two checks that run the page in a hidden browser |
 
 The filmography table, the totals in the prologue and "the company he kept" are not typed in: `app.js` works them
@@ -99,15 +99,16 @@ The page shows its version at the foot, with a "what is new" sheet. Every change
 ## Credits and limits
 
 - Not affiliated with Stanley Kubrick's family or estate, or with any studio or distributor of his films.
-- No film stills, posters or recordings are used. The scenes are original drawings made by the browser, and the
-  sound is synthesised there. Where a film has a famous designed object (a carpet, a computer's eye, a mask), the
+- No posters or recordings are used. The scenes are original drawings made by the browser, and the sound is
+  synthesised there. Five film frames are shown: four from trailers published without a copyright notice and one
+  from *Fear and Desire*, whose copyright was not renewed. They are in the public domain in the United States. Where a film has a famous designed object (a carpet, a computer's eye, a mask), the
   drawing here is my own version of the idea, not a copy of the design.
 - The few tunes that can be heard are old enough to belong to everybody: Johann Strauss II's "The Blue Danube"
   (1866), the opening of Richard Strauss's "Also sprach Zarathustra" (1896), the theme of the last movement of
   Beethoven's Ninth Symphony (1824) and the plainchant "Dies irae". They are played by oscillators, not taken from
   any recording.
 - Photographs: Wikimedia Commons, each credited at the foot of the page with its author, its source and its
-  licence. Two come from the Look Magazine Photograph Collection at the Library of Congress, whose former owner
+  licence. Three come from the Look Magazine Photograph Collection at the Library of Congress, whose former owner
   gave its rights to the public and asked only that the pictures not be used for advertising or trade. The copies
   in `assets/` are resized and carry the same licences as their originals.
 - The three typefaces (Jost, Newsreader, IBM Plex Mono; SIL Open Font License) load from Google Fonts. The page
