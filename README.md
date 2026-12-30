@@ -27,6 +27,7 @@ Then open http://127.0.0.1:8114/.
 | `index.html` | All the text: cover, life, the thirteen chapters, filmography, credits |
 | `styles.css` | Layout, the type, one palette per film |
 | `app.js` | The scroll engine, the numbers worked out from the page, the menu, the timecode, the release notes |
+| `cursor.js` | The mouse cursor: a dot that inverts what is under it and swells on links |
 | `scenes/core.js` | The scene registry, the drawing kit (with one-point perspective), and the sound engine |
 | `scenes/cover.js` | The cover: a gallery with one vanishing point |
 | `scenes/<name>.js` | One file per film: its scroll scene and its sound |
